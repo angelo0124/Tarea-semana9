@@ -1,0 +1,26 @@
+Componentes de un entorno servidor — Semana 9
+
+1. Sistema operativo
+El sistema operativo (SO) es el software base que administra los recursos del hardware (CPU, memoria, disco, red).
+En servidores reales se usan principalmente distribuciones Linux (Ubuntu, Debian, CentOS) por su estabilidad y seguridad.
+El SO permite que múltiples procesos, como Node.js, coexistan y funcionen de forma controlada y aislada.
+
+2. Node.js
+Node.js es el entorno de ejecución que permite correr código JavaScript fuera del navegador, directamente en el servidor.
+Utiliza un modelo de E/S no bloqueante basado en eventos, lo que lo hace muy eficiente para manejar múltiples solicitudes simultáneas.
+Es el motor que interpreta y ejecuta nuestro archivo server.js, haciendo posible que la aplicación responda a los usuarios.
+
+3. Aplicación server.js
+Es el archivo principal que contiene la lógica del servidor: define las rutas, maneja las solicitudes y envía las respuestas.
+En este caso, server.js usa Express para exponer dos rutas: "/" que retorna un texto, y "/estado" que retorna un JSON.
+Sin este archivo, el servidor no tendría ningún comportamiento ni rutas para responder a los clientes.
+
+4. Puerto
+El puerto es un número que identifica un canal de comunicación específico dentro del servidor (en este caso, el puerto 3000).
+Permite que el sistema operativo dirija las solicitudes de red entrantes hacia el proceso correcto (nuestra aplicación Node.js).
+Cuando el servidor "escucha en el puerto 3000", significa que está esperando conexiones HTTP en esa dirección de red.
+
+5. Logs
+Los logs son registros escritos que documentan los eventos, errores y actividad que ocurre dentro del servidor.
+Permiten a los desarrolladores monitorear el comportamiento del servidor, detectar fallas y diagnosticar problemas en tiempo real.
+En producción, los logs son esenciales para la seguridad y estabilidad, ya que sin ellos sería imposible saber qué ocurrió ante un fallo.

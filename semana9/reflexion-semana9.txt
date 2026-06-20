@@ -1,0 +1,13 @@
+Reflexión — Semana 9
+
+¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen de manera estable y segura en un servidor?
+
+Las plataformas digitales comunitarias son espacios donde las personas se organizan, comparten información y toman decisiones colectivas.
+Si el servidor que sostiene esa plataforma falla o es inestable, la comunidad pierde acceso a su medio de comunicación en el momento más crítico.
+La estabilidad del servidor garantiza que los usuarios puedan conectarse en cualquier momento, sin interrupciones inesperadas.
+Un servidor bien configurado, con logs activos y monitoreo constante, permite detectar problemas antes de que afecten a los usuarios.
+La seguridad es igualmente importante: un servidor vulnerable puede ser atacado, comprometiendo datos personales de los miembros de la comunidad.
+Esto generaría una pérdida de confianza difícil de recuperar, ya que las personas dejarían de participar si sienten que su información no está protegida.
+Además, los registros (logs) permiten tener trazabilidad de lo que ocurre, facilitando auditorías y mejoras continuas del sistema.
+En resumen, invertir en servidores estables, seguros y bien documentados no es solo una decisión técnica, sino una responsabilidad hacia la comunidad.
+Una plataforma digital comunitaria necesita servidores confiables para proteger la participación, la confianza y la continuidad del colectivo.
